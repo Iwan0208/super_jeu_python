@@ -26,13 +26,13 @@ Vous pouvez quand même utiliser des librairies qui n'ont pas encore été insta
 # Instructions
 
 ## À faire une fois au début
-`python -m venv .venv` pour créer l'environnement virtuel
-`source .venv/bin/activate`
-`pip install -r requirements.txt` pour installer les librairies necessaires
+- `python -m venv .venv` pour créer l'environnement virtuel
+- `source .venv/bin/activate`
+- `pip install -r requirements.txt` pour installer les librairies necessaires
 
 ## Exécution du code
-`source .venv/bin/activate` avant d'exécuter le code
-`python3 main.py` pour l'exécuter
+- `source .venv/bin/activate` avant d'exécuter le code
+- `python3 main.py` pour l'exécuter
 
 ## Ajouter et publier de nouvelles modifs (2 étapes)
 
@@ -42,7 +42,7 @@ Vous pouvez quand même utiliser des librairies qui n'ont pas encore été insta
 - Toutes les **librairies** ajoutées en import ont aussi été ajoutées **dans le fichier** `requirement.txt`
 
 ### Publier sur le dépôt Git
-`git switch -c <NOM/PSEUDO>`
-`git add .`
-`git commit -m"COMMIT DE <NOM/PSEUDO>"`
-`git push`
+- `git switch -c <NOM/PSEUDO>`
+- `git add .`
+- `git commit -m"COMMIT DE <NOM/PSEUDO>"`
+- `git push`
