@@ -1,10 +1,10 @@
 # Preview
 
-Tu vas devoir modifier le programme.
+Tu as été désigné pour modifier ce programme.
 Tu peux y faire absolument ce que tu veux, que ce soit :
 - Ajouter des fonctionnalités
 - Modifier des fonctionnalités
-- Ajouter ou modifier des fichiers
+- Ajouter ou modifier des fichiers (dont le fichier `main.py`)
 - N'importe quoi qui vienne de ton imagination
 
 Et dans le but que tu veux, que ce soit pour améliorer le programme, pour l'empirer, pour le rendre marrant...
@@ -45,4 +45,8 @@ Vous pouvez quand même utiliser des librairies qui n'ont pas encore été insta
 - `git switch -c <NOM/PSEUDO>`
 - `git add .`
 - `git commit -m"COMMIT DE <NOM/PSEUDO>"`
-- `git push`
+- `git push -u origin <NOM/PSEUDO>`
+
+Attention, tu ne peux faire qu'un seul commit !
+À partir du moment où tu as poussé ton commit sur le dépôt, tu ne pourras plus le modifier (les modifications suivantes ne seront pas prises en compte)
+Donc relis-toi et fais bien attention à avoir mis tout ce que tu voulais.
