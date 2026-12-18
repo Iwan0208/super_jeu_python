@@ -20,7 +20,7 @@ Et dans le but que tu veux, que ce soit pour améliorer le programme, pour l'emp
 - Pas d'utilisation **d'IA** pour générer du code, ça sert franchement à rien
 - Pas d'utilisation de **librairies *lourdes*** comme scikit, qui demandent beaucoup de temps de chargement et peuvent rendre le code plus compliqué pour pas grand chose
 
-Vous pouvez quand même utiliser des librairies qui n'ont pas encore été installées, dans ce cas il faut penser à rajouter le .venv dans le commit
+Vous pouvez quand même utiliser des librairies qui n'ont pas encore été installées, dans ce cas il faut penser à rajouter la librairie dans le `requirements.txt` (et l'ajouter au commit)
 
 
 # Instructions
