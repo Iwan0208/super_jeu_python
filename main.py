@@ -159,6 +159,10 @@ class Serpent(Element):
 def main():
     # Démarre Pygame
     pygame.init()
+    pygame.font.init()
+
+    font = pygame.font.Font(None, 50)
+    deadlabel = font.render("You died", True, (255, 0, 0))
 
     # Fenetre où vont s'afficher tous les éléments
     screen = pygame.display.set_mode((TAILLE_FENETRE['x'] * TAILLE_TUILE, TAILLE_FENETRE['y'] * TAILLE_TUILE))
@@ -200,6 +204,10 @@ def main():
             pomme = Element(randint(0, TAILLE_FENETRE['x']-1), randint(0, TAILLE_FENETRE['y']-1), pygame.Color(255, 0, 0))
 
         if serpent.collision_queue() or not serpent.dans_ecran():
+            screen.blit(deadlabel, (screen.get_width() // 2 - deadlabel.get_width() // 2,
+            screen.get_height() // 2 - deadlabel.get_height() // 2))
+            pygame.display.flip()
+            pygame.time.wait(1000)
             running = False
 
         serpent.deplace()
