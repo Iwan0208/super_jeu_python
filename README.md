@@ -26,7 +26,7 @@ Vous pouvez quand même utiliser des librairies qui n'ont pas encore été insta
 # Instructions
 
 ## À faire une fois au début
-- `python -m venv .venv` pour créer l'environnement virtuel
+- `python3 -m venv .venv` pour créer l'environnement virtuel
 - `source .venv/bin/activate`
 - `pip install -r requirements.txt` pour installer les librairies necessaires
 
