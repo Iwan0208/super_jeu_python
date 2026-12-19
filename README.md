@@ -46,6 +46,7 @@ Vous pouvez quand même utiliser des librairies qui n'ont pas encore été insta
 - `git add .`
 - `git commit -m"COMMIT DE <NOM/PSEUDO>"`
 - `git push -u origin <NOM/PSEUDO>`
+- Fais une demande de pull request sur la branche master
 
 Attention, tu ne peux faire qu'un seul commit !
 À partir du moment où tu as poussé ton commit sur le dépôt, tu ne pourras plus le modifier (les modifications suivantes ne seront pas prises en compte)
